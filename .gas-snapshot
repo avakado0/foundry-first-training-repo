@@ -1,0 +1,8 @@
+FundMeTest:testAddsFunderToArrayOfFunders() (gas: 102952)
+FundMeTest:testFundFailsWithoutEnoughETH() (gas: 25125)
+FundMeTest:testFundUpdatesFundedDataStructure() (gas: 102602)
+FundMeTest:testMimimumDollarIsFive() (gas: 5749)
+FundMeTest:testOnlyOwnerCanWithdraw() (gas: 104645)
+FundMeTest:testPriceFeedVersionIsAccurate() (gas: 11307)
+FundMeTest:testWithdrawFromMultipleFunders() (gas: 464348)
+FundMeTest:testWithdrawWithASingleFunder() (gas: 89887)
