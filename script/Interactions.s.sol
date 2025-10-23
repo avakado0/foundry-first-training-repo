@@ -8,20 +8,18 @@ import {FundMe} from "../src/FundMe.sol";
 contract FundFundMe is Script {
     uint256 constant SEND_VALUE = 0.01 ether;
 
-        functin fundFundMe(address mostRecentlyDeployed) public {
+    function fundFundMe(address mostRecentlyDeployed) public {
         vm.startBroadcast();
         FundMe(payable(mostRecentlyDeployed)).fund{value: SEND_VALUE}();
         vm.stopBroadcast();
-        console.log("Funded FundMe with %s", SEND_VALUE)
+        console.log("Funded FundMe with %s", SEND_VALUE);
     }
 
-    function run () external {
+    function run() external {
         address mostRecentlyDeployed = DevOpsTools.get_most_recent_deployment(
             "FundMe",
             block.chainid
         );
-        fundFundMe(mostRecentlyDeployed)
-
+        fundFundMe(mostRecentlyDeployed);
     }
-
 }
